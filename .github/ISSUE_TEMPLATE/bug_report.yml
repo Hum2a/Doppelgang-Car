@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Doppelgang-Car does not work as described.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this. Do not paste API keys, `.env` contents, or photos of other people.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the Flask server
+        2. Open the Nuxt app
+        3. Upload a photo
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did this happen?
+      options:
+        - Frontend (Nuxt)
+        - Backend (Flask / DeepFace)
+        - API Ninjas or Unsplash
+        - Deployment
+        - Documentation
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Node, Python, and operating system if you know them.
+      placeholder: Node 20, Python 3.11, Ubuntu 24.04
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Redact keys and personal data before pasting.
+      render: text

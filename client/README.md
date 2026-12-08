@@ -1,75 +1,31 @@
-# Nuxt Minimal Starter
+# Doppelgang-Car client
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Nuxt 3 frontend for [Doppelgang-Car](../README.md). Upload a photo on the home page and the app posts it to the Flask API.
+
+The interface title is **Doppelgan-Car**. Routes:
+
+- `/` — upload and result
+- `/about` — short description (the default layout does not mount the navbar, so open this path directly)
 
 ## Setup
 
-Make sure to install dependencies:
-
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+cp .env.example .env
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+The dev server is at <http://localhost:3000>. Start the API in `../server` as well, or set `VITE_API_URL` to an API you can reach. Restart `npm run dev` after changing `.env`.
 
-Build the application for production:
+## Scripts
 
-```bash
-# npm
-npm run build
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Development server |
+| `npm run build` | Production build |
+| `npm run generate` | Static generation |
+| `npm run preview` | Serve the production build locally |
 
-# pnpm
-pnpm build
+Nuxt reads `nuxt.config.ts`. A `nuxt.config.js` with the same settings is also in this folder.
 
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+The public site is <https://doppelgang-car.vercel.app>.

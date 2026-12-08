@@ -65,6 +65,7 @@ pylint.log
 # Local configuration
 .env
 .env.*
+!.env.example
 
 # Files created by editors
 *.bak
